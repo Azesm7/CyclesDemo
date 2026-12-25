@@ -41,7 +41,7 @@
 - `app/src/main/java/com/example/cyclesdemo/CyclesLogic.kt` — вся вычислительная логика (10 функций).
 - `app/src/main/java/com/example/cyclesdemo/VariantCards.kt` — прокручиваемый экран с карточками вариантов.
 - `app/src/main/java/com/example/cyclesdemo/MainActivity.kt` — точка входа и тема.
-- `app/src/test/java/com/example/cyclesdemo/CyclesLogicTest.kt` — 11 модульных тестов, проверяющих все варианты.
+- `app/src/test/java/com/example/cyclesdemo/CyclesLogicTest.kt` — 10 модульных тестов, проверяющих все варианты (плюс 1 шаблонный `ExampleUnitTest`).
 
 ## Технологии
 
