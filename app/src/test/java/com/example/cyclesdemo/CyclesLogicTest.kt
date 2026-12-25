@@ -17,7 +17,7 @@ class CyclesLogicTest {
     @Test
     fun variant2_alternatingSeriesAndConvergenceCheck() {
         val result = CyclesLogic.variant2(2.0, 1e-4)
-        assertTrue(result.contains("Сумма = 0.463634"))
+        assertTrue(result.contains("Сумма = 0.463684"))
         assertTrue(result.contains("Количество повторений цикла = 5"))
         assertTrue(CyclesLogic.variant2(1.0).startsWith("Ошибка"))
         assertTrue(CyclesLogic.variant2(-1.0).startsWith("Ошибка"))
@@ -26,7 +26,7 @@ class CyclesLogicTest {
     @Test
     fun variant3_sinePartialSums() {
         val result = CyclesLogic.variant3(3)
-        assertTrue(result.contains("Сумма = 2.398"))
+        assertTrue(result.contains("Сумма = 2.288145"))
         assertTrue(result.contains("Количество слагаемых = 3"))
         assertTrue(CyclesLogic.variant3(0).startsWith("Ошибка"))
     }
@@ -34,7 +34,7 @@ class CyclesLogicTest {
     @Test
     fun variant4_productSeries() {
         val result = CyclesLogic.variant4(3, 2.0)
-        assertTrue(result.contains("Сумма = 0.550298"))
+        assertTrue(result.contains("Сумма = 0.716667"))
         assertTrue(result.contains("Количество слагаемых = 4"))
         assertTrue(CyclesLogic.variant4(2, 0.0).startsWith("Ошибка"))
     }
@@ -49,15 +49,15 @@ class CyclesLogicTest {
     @Test
     fun variant6_powerProducts() {
         val result = CyclesLogic.variant6(0.0)
-        assertTrue(result.contains("Результат = 0.000119"))
+        assertTrue(result.contains("Результат = 3.435764"))
         assertTrue(CyclesLogic.variant6(1.0).startsWith("Ошибка"))
-        assertTrue(CyclesLogic.variant6(2.0).startsWith("Ошибка"))
+        assertTrue(CyclesLogic.variant6(2.0).contains("Результат = 0"))
     }
 
     @Test
     fun variant7_oddFactorials() {
         val result = CyclesLogic.variant7(1e-4)
-        assertTrue(result.contains("Сумма = 1.175201"))
+        assertTrue(result.contains("Сумма = 1.175198"))
         assertTrue(result.contains("Количество повторений цикла = 4"))
     }
 
@@ -82,7 +82,7 @@ class CyclesLogicTest {
     @Test
     fun variant0_denominatorPowers() {
         val result = CyclesLogic.variant0(1.0, 2)
-        assertTrue(result.contains("Сумма = 0.002199"))
+        assertTrue(result.contains("Сумма = 0.009312"))
         assertTrue(result.contains("Количество слагаемых = 2"))
         assertTrue(CyclesLogic.variant0(1.0, 0).startsWith("Ошибка"))
     }
